@@ -4,7 +4,7 @@ Read ClassTodo’s multilingual science articles and adaptations of OpenStax tex
 
 ## Explore ClassTodo
 
-- **Science tools.** Browse interactive simulators and virtual labs. Build DC circuits, investigate forces and motion, or practice acid–base titration. [Tool directory](https://classtodo.com/#tools) · [VoltLab](https://classtodo.com/tools/voltlab) · [ForceLab](https://classtodo.com/tools/forcelab) · [TitrationLab](https://classtodo.com/tools/titrationlab)
+- **Science tools.** Browse interactive simulators and virtual labs. Build DC circuits, investigate forces and motion, or practice acid–base titration. [Tool gallery with screenshots](tools/README.md) · [Tool directory](https://classtodo.com/#tools) · [VoltLab](https://classtodo.com/tools/voltlab) · [ForceLab](https://classtodo.com/tools/forcelab) · [TitrationLab](https://classtodo.com/tools/titrationlab)
 - **Sitemap.** The XML index covers public pages, lessons, and periodic table entries. The page sitemap lists article URLs and their language versions. [Sitemap index](https://classtodo.com/sitemap.xml) · [Page sitemap](https://classtodo.com/sitemap-pages.xml)
 
 ## Browse by language
