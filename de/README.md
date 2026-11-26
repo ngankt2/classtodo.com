@@ -15,6 +15,7 @@
 ### Säure-Base-Gleichgewichte
 
 - [Säure-Base-Gleichgewichte](chemistry/acid-base-equilibria.md)
+- [pH und pOH](chemistry/ph-and-poh.md)
 
 ### Thermodynamik
 

@@ -15,6 +15,7 @@
 ### अम्ल-क्षार साम्य
 
 - [अम्ल-क्षार साम्य](chemistry/acid-base-equilibria.md)
+- [pH और pOH](chemistry/ph-and-poh.md)
 
 ### ऊष्मागतिकी
 

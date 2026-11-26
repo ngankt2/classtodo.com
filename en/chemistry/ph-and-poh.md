@@ -22,7 +22,15 @@ pH is the negative base-ten logarithm of hydronium activity. In dilute solutions
 | Neutral | $`[\mathrm{H_3O^+}]=[\mathrm{OH^-}]`$ | $`=7`$ |
 | Basic | $`[\mathrm{H_3O^+}]<[\mathrm{OH^-}]`$ | $`>7`$ |
 
-> [Figure 14.2](<https://classtodo.com/science/ph-and-poh#figure-14-2>). At 25 °C, higher pH corresponds to lower pOH.
+**Figure 14.2 · Example pH and pOH values at 25 °C**
+
+| Sample | pH | pOH | $`[\mathrm{H_3O^+}]\;(\mathrm{mol/L})`$ | $`[\mathrm{OH^-}]\;(\mathrm{mol/L})`$ |
+| --- | --- | --- | --- | --- |
+| Acidic sample | 4 | 10 | $`10^{-4}`$ | $`10^{-10}`$ |
+| Pure water | 7 | 7 | $`10^{-7}`$ | $`10^{-7}`$ |
+| Basic sample | 9 | 5 | $`10^{-9}`$ | $`10^{-5}`$ |
+
+At 25 °C, higher pH corresponds to lower pOH.
 
 Neutral pH changes with temperature because the ionic product of water changes. Values below zero or above fourteen are possible. With logarithms, the significant figures in the concentration determine the decimal places you retain in pH.
 

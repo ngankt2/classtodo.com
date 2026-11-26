@@ -15,6 +15,7 @@
 ### Кислотно-основные равновесия
 
 - [Кислотно-основные равновесия](chemistry/acid-base-equilibria.md)
+- [pH и pOH](chemistry/ph-and-poh.md)
 
 ### Термодинамика
 

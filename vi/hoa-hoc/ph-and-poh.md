@@ -22,7 +22,15 @@ pH là số đối của logarit cơ số mười của hoạt độ hydronium. 
 | Trung tính | $`[\mathrm{H_3O^+}]=[\mathrm{OH^-}]`$ | $`=7`$ |
 | Base | $`[\mathrm{H_3O^+}]<[\mathrm{OH^-}]`$ | $`>7`$ |
 
-> [Hình 14.2](<https://classtodo.com/vi/science/ph-and-poh#figure-14-2>). Ở 25 °C, pH tăng thì pOH giảm.
+**Hình 14.2 · Ví dụ về pH và pOH ở 25 °C**
+
+| Mẫu | pH | pOH | $`[\mathrm{H_3O^+}]\;(\mathrm{mol/L})`$ | $`[\mathrm{OH^-}]\;(\mathrm{mol/L})`$ |
+| --- | --- | --- | --- | --- |
+| Mẫu có tính acid | 4 | 10 | $`10^{-4}`$ | $`10^{-10}`$ |
+| Nước tinh khiết | 7 | 7 | $`10^{-7}`$ | $`10^{-7}`$ |
+| Mẫu có tính base | 9 | 5 | $`10^{-9}`$ | $`10^{-5}`$ |
+
+Ở 25 °C, pH tăng thì pOH giảm.
 
 pH trung tính thay đổi theo nhiệt độ vì tích số ion của nước thay đổi. pH có thể nhỏ hơn 0 hoặc lớn hơn 14. Khi lấy logarit, số chữ số có nghĩa của nồng độ quyết định số chữ số giữ lại sau dấu thập phân của pH.
 

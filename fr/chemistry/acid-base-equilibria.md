@@ -6,7 +6,7 @@ Les équilibres acido-basiques sont des équilibres dynamiques qui s’établiss
 
 L’eau de pluie et les eaux souterraines peuvent dissoudre du dioxyde de carbone et former une solution acide diluée. En s’infiltrant dans le calcaire, l’eau réagit avec le carbonate et emporte les substances dissoutes. Au fil du temps, la dissolution de la roche peut élargir des fissures jusqu’à former des grottes. L’effondrement du plafond d’une grotte peut créer une doline.
 
-> [Graphique 14.1](<https://classtodo.com/fr/science/acid-base-equilibria#figure-14-1>). Les eaux souterraines acides peuvent dissoudre les roches carbonatées au fil du temps. Crédit photo : Emil Kehnel.
+> [Figure 14.1](<https://classtodo.com/fr/science/acid-base-equilibria#figure-14-1>). Les eaux souterraines acides peuvent dissoudre les roches carbonatées au fil du temps. Crédit photo : Emil Kehnel.
 
 ```math
 \mathrm{CaCO_3(s)+CO_2(aq)+H_2O(l)\rightleftharpoons Ca^{2+}(aq)+2HCO_3^-(aq)}

@@ -15,6 +15,7 @@
 ### Równowagi kwasowo-zasadowe
 
 - [Równowagi kwasowo-zasadowe](chemistry/acid-base-equilibria.md)
+- [pH i pOH](chemistry/ph-and-poh.md)
 
 ### Termodynamika
 

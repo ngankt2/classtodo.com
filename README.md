@@ -88,22 +88,22 @@ The catalogs reflect the editions published on ClassTodo. Some articles are avai
 | --- | ---: |
 | [English](en/README.md) | 29 |
 | [Tiếng Việt](vi/README.md) | 29 |
-| [简体中文](zh-Hans/README.md) | 5 |
-| [Español](es/README.md) | 5 |
-| [Français](fr/README.md) | 5 |
-| [Deutsch](de/README.md) | 5 |
-| [日本語](ja/README.md) | 5 |
-| [한국어](ko/README.md) | 5 |
-| [Português](pt/README.md) | 5 |
-| [العربية](ar/README.md) | 5 |
-| [हिन्दी](hi/README.md) | 5 |
-| [Bahasa Indonesia](id/README.md) | 5 |
-| [ไทย](th/README.md) | 5 |
-| [Italiano](it/README.md) | 5 |
-| [Русский](ru/README.md) | 5 |
-| [Türkçe](tr/README.md) | 5 |
-| [Polski](pl/README.md) | 5 |
-| [Bahasa Melayu](ms/README.md) | 5 |
+| [简体中文](zh-Hans/README.md) | 6 |
+| [Español](es/README.md) | 6 |
+| [Français](fr/README.md) | 6 |
+| [Deutsch](de/README.md) | 6 |
+| [日本語](ja/README.md) | 6 |
+| [한국어](ko/README.md) | 6 |
+| [Português](pt/README.md) | 6 |
+| [العربية](ar/README.md) | 6 |
+| [हिन्दी](hi/README.md) | 6 |
+| [Bahasa Indonesia](id/README.md) | 6 |
+| [ไทย](th/README.md) | 6 |
+| [Italiano](it/README.md) | 6 |
+| [Русский](ru/README.md) | 6 |
+| [Türkçe](tr/README.md) | 6 |
+| [Polski](pl/README.md) | 6 |
+| [Bahasa Melayu](ms/README.md) | 6 |
 
 ## License
 

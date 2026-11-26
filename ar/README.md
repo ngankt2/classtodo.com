@@ -15,6 +15,7 @@
 ### اتزانات الأحماض والقواعد
 
 - [اتزانات الأحماض والقواعد](chemistry/acid-base-equilibria.md)
+- [الرقم الهيدروجيني pH وpOH](chemistry/ph-and-poh.md)
 
 ### الديناميكا الحرارية
 

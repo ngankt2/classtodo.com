@@ -15,6 +15,7 @@
 ### สมดุลกรด–เบส
 
 - [สมดุลกรด–เบส](chemistry/acid-base-equilibria.md)
+- [pH และ pOH](chemistry/ph-and-poh.md)
 
 ### อุณหพลศาสตร์
 

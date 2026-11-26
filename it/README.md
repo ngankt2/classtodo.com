@@ -15,6 +15,7 @@
 ### Equilibri acido-base
 
 - [Equilibri acido-base](chemistry/acid-base-equilibria.md)
+- [pH e pOH](chemistry/ph-and-poh.md)
 
 ### Termodinamica
 

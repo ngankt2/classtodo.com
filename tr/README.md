@@ -15,6 +15,7 @@
 ### Asit-baz dengeleri
 
 - [Asit-baz dengeleri](chemistry/acid-base-equilibria.md)
+- [pH ve pOH](chemistry/ph-and-poh.md)
 
 ### Termodinamik
 

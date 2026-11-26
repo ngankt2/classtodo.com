@@ -15,6 +15,7 @@
 ### 酸碱平衡
 
 - [酸碱平衡](chemistry/acid-base-equilibria.md)
+- [pH 和 pOH](chemistry/ph-and-poh.md)
 
 ### 热力学
 

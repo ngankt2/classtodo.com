@@ -15,6 +15,7 @@
 ### 酸・塩基平衡
 
 - [酸・塩基平衡](chemistry/acid-base-equilibria.md)
+- [pH と pOH](chemistry/ph-and-poh.md)
 
 ### 熱力学
 

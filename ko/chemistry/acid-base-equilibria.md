@@ -6,7 +6,7 @@
 
 빗물과 지하수에 이산화 탄소가 녹으면 묽은 산성 용액이 생길 수 있습니다. 이 물이 석회암에 스며들면 탄산염과 반응해 물질을 녹이고, 녹은 물질을 다른 곳으로 운반합니다. 오랜 시간 암석이 녹으면 틈이 넓어져 동굴이 될 수 있습니다. 동굴의 천장이 무너지면 지표에 함몰 구덩이가 생길 수 있습니다.
 
-> [.... 14.1](<https://classtodo.com/ko/science/acid-base-equilibria#figure-14-1>). 산성 지하수는 오랜 시간에 걸쳐 탄산염 암석을 녹일 수 있습니다. 사진: Emil Kehnel.
+> [그림 14.1](<https://classtodo.com/ko/science/acid-base-equilibria#figure-14-1>). 산성 지하수는 오랜 시간에 걸쳐 탄산염 암석을 녹일 수 있습니다. 사진: Emil Kehnel.
 
 ```math
 \mathrm{CaCO_3(s)+CO_2(aq)+H_2O(l)\rightleftharpoons Ca^{2+}(aq)+2HCO_3^-(aq)}

@@ -15,6 +15,7 @@
 ### Kesetimbangan asam–basa
 
 - [Kesetimbangan asam–basa](chemistry/acid-base-equilibria.md)
+- [pH dan pOH](chemistry/ph-and-poh.md)
 
 ### Termodinamika
 

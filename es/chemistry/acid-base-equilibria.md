@@ -6,7 +6,7 @@ Los equilibrios ácido-base son equilibrios dinámicos en reacciones reversibles
 
 El agua de lluvia y las aguas subterráneas pueden disolver dióxido de carbono y formar una disolución ácida diluida. Al infiltrarse en la roca caliza, el agua reacciona con el carbonato y arrastra las sustancias disueltas. Con el tiempo, la disolución de la roca puede ensanchar las grietas hasta formar cuevas. Si se hunde el techo de una cueva, puede formarse una dolina.
 
-> [Gráfico 14.1](<https://classtodo.com/es/science/acid-base-equilibria#figure-14-1>). Las aguas subterráneas ácidas pueden disolver las rocas carbonatadas con el paso del tiempo. Fotografía de Emil Kehnel.
+> [Figura 14.1](<https://classtodo.com/es/science/acid-base-equilibria#figure-14-1>). Las aguas subterráneas ácidas pueden disolver las rocas carbonatadas con el paso del tiempo. Fotografía de Emil Kehnel.
 
 ```math
 \mathrm{CaCO_3(s)+CO_2(aq)+H_2O(l)\rightleftharpoons Ca^{2+}(aq)+2HCO_3^-(aq)}
