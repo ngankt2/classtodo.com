@@ -1,0 +1,17 @@
+# ClassTodo · Español
+
+[ClassTodo Science Library](../README.md)
+
+## Física
+
+### Circuitos eléctricos
+
+- [Ley de Ohm](physics/ohms-law.md)
+- [Resistencias en serie y en paralelo](physics/resistors-in-series-and-parallel.md)
+- [Resistividad y resistencia](physics/resistivity-and-resistance.md)
+
+## Química
+
+### Termodinámica
+
+- [Propiedades termodinámicas estándar de algunas sustancias](chemistry/standard-thermodynamic-properties.md)

@@ -1,0 +1,17 @@
+# ClassTodo · Bahasa Indonesia
+
+[ClassTodo Science Library](../README.md)
+
+## Fisika
+
+### Rangkaian listrik
+
+- [Hukum Ohm](physics/ohms-law.md)
+- [Resistor seri dan paralel](physics/resistors-in-series-and-parallel.md)
+- [Resistivitas dan hambatan](physics/resistivity-and-resistance.md)
+
+## Kimia
+
+### Termodinamika
+
+- [Sifat termodinamika standar beberapa zat](chemistry/standard-thermodynamic-properties.md)

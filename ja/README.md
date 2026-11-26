@@ -1,0 +1,17 @@
+# ClassTodo · 日本語
+
+[ClassTodo Science Library](../README.md)
+
+## 物理
+
+### 電気回路
+
+- [オームの法則](physics/ohms-law.md)
+- [抵抗の直列接続と並列接続](physics/resistors-in-series-and-parallel.md)
+- [抵抗率と電気抵抗](physics/resistivity-and-resistance.md)
+
+## 化学
+
+### 熱力学
+
+- [主な物質の標準熱力学量](chemistry/standard-thermodynamic-properties.md)

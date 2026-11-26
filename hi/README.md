@@ -1,0 +1,17 @@
+# ClassTodo · हिन्दी
+
+[ClassTodo Science Library](../README.md)
+
+## भौतिकी
+
+### विद्युत परिपथ
+
+- [ओम का नियम](physics/ohms-law.md)
+- [श्रेणी और समांतर क्रम में प्रतिरोधक](physics/resistors-in-series-and-parallel.md)
+- [प्रतिरोधकता और प्रतिरोध](physics/resistivity-and-resistance.md)
+
+## रसायन विज्ञान
+
+### ऊष्मागतिकी
+
+- [चुनिंदा पदार्थों के मानक ऊष्मागतिक गुण](chemistry/standard-thermodynamic-properties.md)
