@@ -12,6 +12,10 @@
 
 ## 화학
 
+### 산·염기 평형
+
+- [산·염기 평형](chemistry/acid-base-equilibria.md)
+
 ### 열역학
 
 - [주요 물질의 표준 열역학량](chemistry/standard-thermodynamic-properties.md)

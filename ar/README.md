@@ -12,6 +12,10 @@
 
 ## الكيمياء
 
+### اتزانات الأحماض والقواعد
+
+- [اتزانات الأحماض والقواعد](chemistry/acid-base-equilibria.md)
+
 ### الديناميكا الحرارية
 
 - [الخواص الديناميكية الحرارية القياسية لمواد مختارة](chemistry/standard-thermodynamic-properties.md)

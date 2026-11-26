@@ -12,6 +12,10 @@
 
 ## Chemia
 
+### Równowagi kwasowo-zasadowe
+
+- [Równowagi kwasowo-zasadowe](chemistry/acid-base-equilibria.md)
+
 ### Termodynamika
 
 - [Standardowe właściwości termodynamiczne wybranych substancji](chemistry/standard-thermodynamic-properties.md)

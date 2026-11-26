@@ -12,6 +12,10 @@
 
 ## रसायन विज्ञान
 
+### अम्ल-क्षार साम्य
+
+- [अम्ल-क्षार साम्य](chemistry/acid-base-equilibria.md)
+
 ### ऊष्मागतिकी
 
 - [चुनिंदा पदार्थों के मानक ऊष्मागतिक गुण](chemistry/standard-thermodynamic-properties.md)

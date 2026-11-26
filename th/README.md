@@ -12,6 +12,10 @@
 
 ## เคมี
 
+### สมดุลกรด–เบส
+
+- [สมดุลกรด–เบส](chemistry/acid-base-equilibria.md)
+
 ### อุณหพลศาสตร์
 
 - [สมบัติทางอุณหพลศาสตร์มาตรฐานของสารบางชนิด](chemistry/standard-thermodynamic-properties.md)

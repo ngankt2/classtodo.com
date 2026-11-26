@@ -12,6 +12,10 @@
 
 ## 化学
 
+### 酸碱平衡
+
+- [酸碱平衡](chemistry/acid-base-equilibria.md)
+
 ### 热力学
 
 - [部分物质的标准热力学性质](chemistry/standard-thermodynamic-properties.md)

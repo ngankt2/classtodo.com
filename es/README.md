@@ -12,6 +12,10 @@
 
 ## Química
 
+### Equilibrios ácido-base
+
+- [Equilibrios ácido-base](chemistry/acid-base-equilibria.md)
+
 ### Termodinámica
 
 - [Propiedades termodinámicas estándar de algunas sustancias](chemistry/standard-thermodynamic-properties.md)

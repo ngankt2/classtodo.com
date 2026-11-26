@@ -1,6 +1,6 @@
 # Acid–base equilibria
 
-Start with acid–base reactions in nature and follow the chapter from proton transfer to titration.
+Acid–base equilibria are dynamic balances in reversible reactions involving proton transfer. They help explain the pH of solutions, how buffers work and how to interpret titration curves.
 
 ## Acids and bases in nature
 

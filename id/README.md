@@ -12,6 +12,10 @@
 
 ## Kimia
 
+### Kesetimbangan asam–basa
+
+- [Kesetimbangan asam–basa](chemistry/acid-base-equilibria.md)
+
 ### Termodinamika
 
 - [Sifat termodinamika standar beberapa zat](chemistry/standard-thermodynamic-properties.md)

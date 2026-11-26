@@ -12,6 +12,10 @@
 
 ## Chemie
 
+### Säure-Base-Gleichgewichte
+
+- [Säure-Base-Gleichgewichte](chemistry/acid-base-equilibria.md)
+
 ### Thermodynamik
 
 - [Thermodynamische Standardgrößen ausgewählter Stoffe](chemistry/standard-thermodynamic-properties.md)

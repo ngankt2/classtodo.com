@@ -1,6 +1,6 @@
 # Cân bằng acid – base
 
-Bắt đầu từ phản ứng acid – base trong tự nhiên rồi theo dõi cả chương từ sự chuyển proton đến chuẩn độ.
+Cân bằng acid – base là cân bằng động trong các phản ứng thuận nghịch có sự chuyển proton. Cân bằng này giúp giải thích pH của dung dịch, cách dung dịch đệm hoạt động và cách đọc đường cong chuẩn độ.
 
 ## Acid và base trong tự nhiên
 

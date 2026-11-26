@@ -12,6 +12,10 @@
 
 ## Kimia
 
+### Keseimbangan asid–bes
+
+- [Keseimbangan asid–bes](chemistry/acid-base-equilibria.md)
+
 ### Termodinamik
 
 - [Sifat termodinamik piawai bagi bahan terpilih](chemistry/standard-thermodynamic-properties.md)

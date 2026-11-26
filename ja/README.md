@@ -12,6 +12,10 @@
 
 ## 化学
 
+### 酸・塩基平衡
+
+- [酸・塩基平衡](chemistry/acid-base-equilibria.md)
+
 ### 熱力学
 
 - [主な物質の標準熱力学量](chemistry/standard-thermodynamic-properties.md)

@@ -12,6 +12,10 @@
 
 ## Kimya
 
+### Asit-baz dengeleri
+
+- [Asit-baz dengeleri](chemistry/acid-base-equilibria.md)
+
 ### Termodinamik
 
 - [Bazı maddelerin standart termodinamik özellikleri](chemistry/standard-thermodynamic-properties.md)
