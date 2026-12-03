@@ -6,6 +6,132 @@ Read ClassTodo’s multilingual science articles and adaptations of OpenStax tex
 
 ## Featured tools
 
+### ESP32 Breadboard 3D
+
+Wire LEDs, pushbuttons, and analog inputs on a virtual breadboard. Inspect the ESP32 module while learning how its pins work. [Open ESP32 Breadboard 3D](https://classtodo.com/labs/esp32lab)
+
+![ESP32 and components on a virtual 3D breadboard](tools/images/esp32lab.jpg)
+
+### GeneratorLab
+
+Compare the voltage waveforms of AC and DC generators. Change the core material to see how it affects the output. [Open GeneratorLab](https://classtodo.com/labs/generatorlab)
+
+![Generator simulation with a rotating coil and voltage waveforms](tools/images/generatorlab.jpg)
+
+### PhotoelectricLab
+
+Change the wavelength and intensity of light in a virtual phototube. Use the stopping voltage to investigate the energy of emitted electrons. [Open PhotoelectricLab](https://classtodo.com/labs/photoelectriclab)
+
+![Photoelectric effect simulation with a phototube and light controls](tools/images/photoelectriclab.jpg)
+
+### DoubleSlitLab
+
+Compare wave interference with the pattern that builds up from individual detections. Turn on which-path detection to see how the fringes change. [Open DoubleSlitLab](https://classtodo.com/labs/doubleslitlab)
+
+![Double-slit simulation with a detector screen and experiment controls](tools/images/doubleslitlab.jpg)
+
+### BernoulliLab
+
+Send fluid through a Venturi tube and compare speed and static pressure in the wide and narrow sections. [Open BernoulliLab](https://classtodo.com/labs/bernoullilab)
+
+![Venturi tube simulation with flow and pressure readings](tools/images/bernoullilab.jpg)
+
+### DopplerLab
+
+Move a source through a medium to see wavefronts bunch ahead and spread behind it. Compare subsonic motion with a supersonic Mach cone. [Open DopplerLab](https://classtodo.com/labs/dopplerlab)
+
+![Doppler simulation with a moving source and wavefronts](tools/images/dopplerlab.jpg)
+
+### RelativityLab
+
+Vary a spacecraft’s speed and compare how observers measure elapsed time and length. Follow the Lorentz factor as speed approaches the speed of light. [Open RelativityLab](https://classtodo.com/labs/relativitylab)
+
+![Special relativity simulation with a spacecraft and comparison controls](tools/images/relativitylab.jpg)
+
+### SpacetimeLab
+
+Launch modeled particles or rays around a black hole and compare trajectories that precess, escape, or fall inward. [Open SpacetimeLab](https://classtodo.com/labs/spacetimelab)
+
+![Curved-space simulation with a black hole and trajectory controls](tools/images/spacetimelab.jpg)
+
+### AtomLab
+
+Explore elements with 3D Bohr and orbital views, build atoms from subatomic particles, and try the molecule builder. [Open AtomLab](https://classtodo.com/atomlab)
+
+![Carbon in AtomLab’s 3D Bohr shell view beside its element data](tools/images/atomlab.jpg)
+
+### Anatomy Lab 3D
+
+Explore a layered 3D human model. Toggle anatomical systems, inspect structures, and use cross-sections to see how they fit together. [Open Anatomy Lab 3D](https://classtodo.com/anatomy)
+
+![Anatomy Lab 3D human model with an anatomical systems panel](tools/images/anatomy.jpg)
+
+### GeoGlobeLab
+
+Explore dated earthquake, storm, wildfire, eclipse, and satellite data on a 3D globe. Change map layers to compare where events occur. [Open GeoGlobeLab](https://classtodo.com/labs/geoglobelab)
+
+![GeoGlobeLab globe with geographic layers and event controls](tools/images/geoglobelab.jpg)
+
+### Tectonic Atlas
+
+Explore 52 tectonic plates, inspect their boundaries, and compare local relative speeds in the PB2002 plate model. [Open Tectonic Atlas](https://classtodo.com/labs/tectonicatlas)
+
+![Tectonic Atlas globe with plate boundaries and an inspector](tools/images/tectonicatlas.jpg)
+
+### SolarSystemLab
+
+Move through time in a 3D Solar System to compare the modeled orbits of planets, moons, and comets. [Open SolarSystemLab](https://classtodo.com/labs/solarsystemlab)
+
+![SolarSystemLab showing planetary orbits in 3D](tools/images/solarsystemlab.jpg)
+
+### GalaxyLab
+
+Explore the Milky Way’s bar, spiral arms, and halo. Find the Solar System in the model and compare other galaxy shapes. [Open GalaxyLab](https://classtodo.com/labs/galaxylab)
+
+![GalaxyLab view of the Milky Way and its structures](tools/images/galaxylab.jpg)
+
+### BlackHoleLab
+
+Explore a visual model of light bending around a black hole. Examine the shadow, photon ring, and appearance of the accretion disk. [Open BlackHoleLab](https://classtodo.com/labs/blackholelab)
+
+![BlackHoleLab model of a black hole shadow and accretion disk](tools/images/blackholelab.jpg)
+
+### EclipseLab
+
+Change the geometry of the Sun, Earth, and Moon to compare solar and lunar eclipses and see how shadows are cast. [Open EclipseLab](https://classtodo.com/labs/eclipselab)
+
+![Eclipse simulation with the Sun, Earth, Moon, and shadow controls](tools/images/eclipselab.jpg)
+
+### SkyLab
+
+Set a location and time to explore the sky. Follow constellations, stars, planets, and the Moon as the date changes. [Open SkyLab](https://classtodo.com/labs/skylab)
+
+![SkyLab virtual night sky with stars and observer controls](tools/images/skylab.jpg)
+
+### UR5e
+
+Move the six rotary joints of a UR5e arm. Select parts and separate assemblies to see how they are arranged. [Open UR5e](https://classtodo.com/labs/ur5elab)
+
+![Interactive UR5e arm model with joint controls](tools/images/ur5elab.jpg)
+
+### Franka Panda
+
+Move the seven rotary joints of the Franka Panda arm and inspect its assemblies from different angles. [Open Franka Panda](https://classtodo.com/labs/pandalab)
+
+![Franka Panda robot arm with interactive joint controls](tools/images/pandalab.jpg)
+
+### ARX5
+
+Rotate the joints of an ARX5 arm and inspect individual parts in its 3D model. [Open ARX5](https://classtodo.com/labs/arx5lab)
+
+![ARX5 robot arm in the 3D parts explorer](tools/images/arx5lab.jpg)
+
+### RobotLab
+
+Browse robot models, inspect parts, and move available joints to see how each model is assembled. [Open RobotLab](https://classtodo.com/robotlab)
+
+![RobotLab model catalog with robot selection cards](tools/images/robotlab.jpg)
+
 ### Circuit Lab
 
 Build and run circuits by placing components on a board and wiring their terminals. The example shows a battery powering a lamp, with an ammeter in series to measure current and a voltmeter across the lamp to measure its voltage. [Open the Circuit Lab board](https://classtodo.com/circuitlab/board)
@@ -50,11 +176,11 @@ Open any tool directly from the list below. [Browse tools on ClassTodo](https://
 
 ### Computer Science
 
-[ESP32 Lab](<https://classtodo.com/esp32>) · [Arduino Lab](<https://classtodo.com/arduino>) · [Microchip Lab](<https://classtodo.com/tools/microchip>) · [LogicLab](<https://classtodo.com/tools/logiclab>)
+[ESP32 Lab](<https://classtodo.com/esp32>) · [ESP32 Breadboard 3D](<https://classtodo.com/labs/esp32lab>) · [Arduino Lab](<https://classtodo.com/arduino>) · [Microchip Lab](<https://classtodo.com/labs/microchip>) · [LogicLab](<https://classtodo.com/labs/logiclab>)
 
 ### Physics
 
-[Mechanics 3D](<https://classtodo.com/mechanics>) · [Circuit Lab](<https://classtodo.com/circuitlab>) · [PressureLab](<https://classtodo.com/tools/pressurelab>) · [StringLab](<https://classtodo.com/tools/stringlab>) · [MachineLab](<https://classtodo.com/tools/machinelab>) · [EnergyLab](<https://classtodo.com/tools/energylab>) · [GasLab](<https://classtodo.com/tools/gaslab>) · [OrbitLab](<https://classtodo.com/tools/orbitlab>) · [ColorLab](<https://classtodo.com/tools/colorlab>) · [ElectronLab](<https://classtodo.com/tools/electronlab>) · [LightLab](<https://classtodo.com/tools/lightlab>) · [ForceLab](<https://classtodo.com/tools/forcelab>) · [OscillationLab](<https://classtodo.com/tools/oscillationlab>) · [BuoyancyLab](<https://classtodo.com/tools/buoyancylab>) · [HeatLab](<https://classtodo.com/tools/heatlab>) · [CollisionLab](<https://classtodo.com/tools/collisionlab>) · [SoundLab](<https://classtodo.com/tools/soundlab>) · [ElectricFieldLab](<https://classtodo.com/tools/electricfieldlab>) · [MagnetLab](<https://classtodo.com/tools/magnetlab>) · [InductionLab](<https://classtodo.com/tools/inductionlab>) · [SpinLab](<https://classtodo.com/tools/spinlab>) · [RocketLab](<https://classtodo.com/tools/rocketlab>) · [VoltLab](<https://classtodo.com/tools/voltlab>)
+[GeneratorLab](<https://classtodo.com/labs/generatorlab>) · [PhotoelectricLab](<https://classtodo.com/labs/photoelectriclab>) · [DoubleSlitLab](<https://classtodo.com/labs/doubleslitlab>) · [BernoulliLab](<https://classtodo.com/labs/bernoullilab>) · [DopplerLab](<https://classtodo.com/labs/dopplerlab>) · [RelativityLab](<https://classtodo.com/labs/relativitylab>) · [SpacetimeLab](<https://classtodo.com/labs/spacetimelab>) · [Mechanics 3D](<https://classtodo.com/mechanics>) · [Circuit Lab](<https://classtodo.com/circuitlab>) · [PressureLab](<https://classtodo.com/labs/pressurelab>) · [StringLab](<https://classtodo.com/labs/stringlab>) · [MachineLab](<https://classtodo.com/labs/machinelab>) · [EnergyLab](<https://classtodo.com/labs/energylab>) · [GasLab](<https://classtodo.com/labs/gaslab>) · [OrbitLab](<https://classtodo.com/labs/orbitlab>) · [ColorLab](<https://classtodo.com/labs/colorlab>) · [ElectronLab](<https://classtodo.com/labs/electronlab>) · [LightLab](<https://classtodo.com/labs/lightlab>) · [ForceLab](<https://classtodo.com/labs/forcelab>) · [OscillationLab](<https://classtodo.com/labs/oscillationlab>) · [BuoyancyLab](<https://classtodo.com/labs/buoyancylab>) · [HeatLab](<https://classtodo.com/labs/heatlab>) · [CollisionLab](<https://classtodo.com/labs/collisionlab>) · [SoundLab](<https://classtodo.com/labs/soundlab>) · [ElectricFieldLab](<https://classtodo.com/labs/electricfieldlab>) · [MagnetLab](<https://classtodo.com/labs/magnetlab>) · [InductionLab](<https://classtodo.com/labs/inductionlab>) · [SpinLab](<https://classtodo.com/labs/spinlab>) · [RocketLab](<https://classtodo.com/labs/rocketlab>) · [VoltLab](<https://classtodo.com/labs/voltlab>)
 
 ### Crafts
 
@@ -62,19 +188,27 @@ Open any tool directly from the list below. [Browse tools on ClassTodo](https://
 
 ### Chemistry
 
-[PeriodicLab](<https://classtodo.com/periodiclab>) · [TitrationLab](<https://classtodo.com/tools/titrationlab>) · [LimeLab](<https://classtodo.com/tools/limelab>) · [AcidBaseLab](<https://classtodo.com/tools/acidbaselab>) · [ReactivityLab](<https://classtodo.com/tools/reactivitylab>) · [GalvanicLab](<https://classtodo.com/tools/galvaniclab>) · [SaltCrystalLab](<https://classtodo.com/tools/saltcrystallab>) · [HydrateLab](<https://classtodo.com/tools/hydratelab>) · [ElectrolysisLab](<https://classtodo.com/tools/electrolysislab>) · [CalorimetryLab](<https://classtodo.com/tools/calorimetrylab>) · [IonDetectLab](<https://classtodo.com/tools/iondetectlab>) · [EquilibriumLab](<https://classtodo.com/tools/equilibriumlab>) · [GasCollectLab](<https://classtodo.com/tools/gascollectlab>) · [KineticsLab](<https://classtodo.com/tools/kineticslab>)
+[PeriodicLab](<https://classtodo.com/periodiclab>) · [TitrationLab](<https://classtodo.com/labs/titrationlab>) · [LimeLab](<https://classtodo.com/labs/limelab>) · [AtomLab](<https://classtodo.com/atomlab>) · [AcidBaseLab](<https://classtodo.com/labs/acidbaselab>) · [ReactivityLab](<https://classtodo.com/labs/reactivitylab>) · [GalvanicLab](<https://classtodo.com/labs/galvaniclab>) · [SaltCrystalLab](<https://classtodo.com/labs/saltcrystallab>) · [HydrateLab](<https://classtodo.com/labs/hydratelab>) · [ElectrolysisLab](<https://classtodo.com/labs/electrolysislab>) · [CalorimetryLab](<https://classtodo.com/labs/calorimetrylab>) · [IonDetectLab](<https://classtodo.com/labs/iondetectlab>) · [EquilibriumLab](<https://classtodo.com/labs/equilibriumlab>) · [GasCollectLab](<https://classtodo.com/labs/gascollectlab>) · [KineticsLab](<https://classtodo.com/labs/kineticslab>)
 
 ### Mathematics
 
-[TriangleLab](<https://classtodo.com/tools/trianglelab>) · [GeometryLab](<https://classtodo.com/tools/geometrylab>) · [AlgebraLab](<https://classtodo.com/tools/algebralab>) · [FunctionLab](<https://classtodo.com/tools/functionlab>) · [SolidLab](<https://classtodo.com/tools/solidlab>) · [TrigLab](<https://classtodo.com/tools/triglab>) · [ProbabilityLab](<https://classtodo.com/tools/probabilitylab>) · [StatisticsLab](<https://classtodo.com/tools/statisticslab>)
+[TriangleLab](<https://classtodo.com/labs/trianglelab>) · [GeometryLab](<https://classtodo.com/labs/geometrylab>) · [AlgebraLab](<https://classtodo.com/labs/algebralab>) · [FunctionLab](<https://classtodo.com/labs/functionlab>) · [SolidLab](<https://classtodo.com/labs/solidlab>) · [TrigLab](<https://classtodo.com/labs/triglab>) · [ProbabilityLab](<https://classtodo.com/labs/probabilitylab>) · [StatisticsLab](<https://classtodo.com/labs/statisticslab>)
 
 ### Biology
 
-[CellLab](<https://classtodo.com/tools/celllab>) · [PeaLab](<https://classtodo.com/tools/pealab>) · [FlyLab](<https://classtodo.com/tools/flylab>)
+[CellLab](<https://classtodo.com/labs/celllab>) · [Anatomy Lab 3D](<https://classtodo.com/anatomy>) · [PeaLab](<https://classtodo.com/labs/pealab>) · [FlyLab](<https://classtodo.com/labs/flylab>)
 
 ### Geography
 
-[EarthMotion](<https://classtodo.com/earthmotion>) · [WaterCycleLab](<https://classtodo.com/tools/watercyclelab>)
+[EarthMotion](<https://classtodo.com/earthmotion>) · [WaterCycleLab](<https://classtodo.com/labs/watercyclelab>) · [GeoGlobeLab](<https://classtodo.com/labs/geoglobelab>) · [Tectonic Atlas](<https://classtodo.com/labs/tectonicatlas>)
+
+### Astronomy
+
+[SolarSystemLab](<https://classtodo.com/labs/solarsystemlab>) · [GalaxyLab](<https://classtodo.com/labs/galaxylab>) · [BlackHoleLab](<https://classtodo.com/labs/blackholelab>) · [EclipseLab](<https://classtodo.com/labs/eclipselab>) · [SkyLab](<https://classtodo.com/labs/skylab>)
+
+### Robotics
+
+[UR5e](<https://classtodo.com/labs/ur5elab>) · [Franka Panda](<https://classtodo.com/labs/pandalab>) · [ARX5](<https://classtodo.com/labs/arx5lab>) · [RobotLab](<https://classtodo.com/robotlab>)
 
 ## Sitemap
 

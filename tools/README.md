@@ -1,6 +1,132 @@
 # ClassTodo Tool Gallery
 
-Explore six ClassTodo tools for electronics, physics, chemistry, and paper folding. Each section shows the tool in use and links to the corresponding activity. [ClassTodo tool directory](https://classtodo.com/#tools)
+Explore ClassTodo tools for electronics, physics, chemistry, biology, geography, astronomy, robotics, and paper folding. [ClassTodo tool directory](https://classtodo.com/#tools)
+
+## ESP32 Breadboard 3D
+
+Wire LEDs, pushbuttons, and analog inputs on a virtual breadboard. Inspect the ESP32 module while learning how its pins work. [Open ESP32 Breadboard 3D](https://classtodo.com/labs/esp32lab)
+
+![ESP32 and components on a virtual 3D breadboard](images/esp32lab.jpg)
+
+## GeneratorLab
+
+Compare the voltage waveforms of AC and DC generators. Change the core material to see how it affects the output. [Open GeneratorLab](https://classtodo.com/labs/generatorlab)
+
+![Generator simulation with a rotating coil and voltage waveforms](images/generatorlab.jpg)
+
+## PhotoelectricLab
+
+Change the wavelength and intensity of light in a virtual phototube. Use the stopping voltage to investigate the energy of emitted electrons. [Open PhotoelectricLab](https://classtodo.com/labs/photoelectriclab)
+
+![Photoelectric effect simulation with a phototube and light controls](images/photoelectriclab.jpg)
+
+## DoubleSlitLab
+
+Compare wave interference with the pattern that builds up from individual detections. Turn on which-path detection to see how the fringes change. [Open DoubleSlitLab](https://classtodo.com/labs/doubleslitlab)
+
+![Double-slit simulation with a detector screen and experiment controls](images/doubleslitlab.jpg)
+
+## BernoulliLab
+
+Send fluid through a Venturi tube and compare speed and static pressure in the wide and narrow sections. [Open BernoulliLab](https://classtodo.com/labs/bernoullilab)
+
+![Venturi tube simulation with flow and pressure readings](images/bernoullilab.jpg)
+
+## DopplerLab
+
+Move a source through a medium to see wavefronts bunch ahead and spread behind it. Compare subsonic motion with a supersonic Mach cone. [Open DopplerLab](https://classtodo.com/labs/dopplerlab)
+
+![Doppler simulation with a moving source and wavefronts](images/dopplerlab.jpg)
+
+## RelativityLab
+
+Vary a spacecraft’s speed and compare how observers measure elapsed time and length. Follow the Lorentz factor as speed approaches the speed of light. [Open RelativityLab](https://classtodo.com/labs/relativitylab)
+
+![Special relativity simulation with a spacecraft and comparison controls](images/relativitylab.jpg)
+
+## SpacetimeLab
+
+Launch modeled particles or rays around a black hole and compare trajectories that precess, escape, or fall inward. [Open SpacetimeLab](https://classtodo.com/labs/spacetimelab)
+
+![Curved-space simulation with a black hole and trajectory controls](images/spacetimelab.jpg)
+
+## AtomLab
+
+Explore elements with 3D Bohr and orbital views, build atoms from subatomic particles, and try the molecule builder. [Open AtomLab](https://classtodo.com/atomlab)
+
+![Carbon in AtomLab’s 3D Bohr shell view beside its element data](images/atomlab.jpg)
+
+## Anatomy Lab 3D
+
+Explore a layered 3D human model. Toggle anatomical systems, inspect structures, and use cross-sections to see how they fit together. [Open Anatomy Lab 3D](https://classtodo.com/anatomy)
+
+![Anatomy Lab 3D human model with an anatomical systems panel](images/anatomy.jpg)
+
+## GeoGlobeLab
+
+Explore dated earthquake, storm, wildfire, eclipse, and satellite data on a 3D globe. Change map layers to compare where events occur. [Open GeoGlobeLab](https://classtodo.com/labs/geoglobelab)
+
+![GeoGlobeLab globe with geographic layers and event controls](images/geoglobelab.jpg)
+
+## Tectonic Atlas
+
+Explore 52 tectonic plates, inspect their boundaries, and compare local relative speeds in the PB2002 plate model. [Open Tectonic Atlas](https://classtodo.com/labs/tectonicatlas)
+
+![Tectonic Atlas globe with plate boundaries and an inspector](images/tectonicatlas.jpg)
+
+## SolarSystemLab
+
+Move through time in a 3D Solar System to compare the modeled orbits of planets, moons, and comets. [Open SolarSystemLab](https://classtodo.com/labs/solarsystemlab)
+
+![SolarSystemLab showing planetary orbits in 3D](images/solarsystemlab.jpg)
+
+## GalaxyLab
+
+Explore the Milky Way’s bar, spiral arms, and halo. Find the Solar System in the model and compare other galaxy shapes. [Open GalaxyLab](https://classtodo.com/labs/galaxylab)
+
+![GalaxyLab view of the Milky Way and its structures](images/galaxylab.jpg)
+
+## BlackHoleLab
+
+Explore a visual model of light bending around a black hole. Examine the shadow, photon ring, and appearance of the accretion disk. [Open BlackHoleLab](https://classtodo.com/labs/blackholelab)
+
+![BlackHoleLab model of a black hole shadow and accretion disk](images/blackholelab.jpg)
+
+## EclipseLab
+
+Change the geometry of the Sun, Earth, and Moon to compare solar and lunar eclipses and see how shadows are cast. [Open EclipseLab](https://classtodo.com/labs/eclipselab)
+
+![Eclipse simulation with the Sun, Earth, Moon, and shadow controls](images/eclipselab.jpg)
+
+## SkyLab
+
+Set a location and time to explore the sky. Follow constellations, stars, planets, and the Moon as the date changes. [Open SkyLab](https://classtodo.com/labs/skylab)
+
+![SkyLab virtual night sky with stars and observer controls](images/skylab.jpg)
+
+## UR5e
+
+Move the six rotary joints of a UR5e arm. Select parts and separate assemblies to see how they are arranged. [Open UR5e](https://classtodo.com/labs/ur5elab)
+
+![Interactive UR5e arm model with joint controls](images/ur5elab.jpg)
+
+## Franka Panda
+
+Move the seven rotary joints of the Franka Panda arm and inspect its assemblies from different angles. [Open Franka Panda](https://classtodo.com/labs/pandalab)
+
+![Franka Panda robot arm with interactive joint controls](images/pandalab.jpg)
+
+## ARX5
+
+Rotate the joints of an ARX5 arm and inspect individual parts in its 3D model. [Open ARX5](https://classtodo.com/labs/arx5lab)
+
+![ARX5 robot arm in the 3D parts explorer](images/arx5lab.jpg)
+
+## RobotLab
+
+Browse robot models, inspect parts, and move available joints to see how each model is assembled. [Open RobotLab](https://classtodo.com/robotlab)
+
+![RobotLab model catalog with robot selection cards](images/robotlab.jpg)
 
 ## Circuit Lab
 
