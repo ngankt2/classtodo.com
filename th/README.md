@@ -10,6 +10,10 @@
 - [ตัวต้านทานแบบอนุกรมและขนาน](physics/resistors-in-series-and-parallel.md)
 - [สภาพต้านทานไฟฟ้าและความต้านทาน](physics/resistivity-and-resistance.md)
 
+### การสั่น
+
+- [คลื่นนิ่งและการสั่นพ้อง](physics/standing-waves-and-resonance.md)
+
 ## เคมี
 
 ### สมดุลกรด–เบส

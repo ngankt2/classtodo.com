@@ -10,6 +10,10 @@
 - [Résistances en série et en parallèle](physics/resistors-in-series-and-parallel.md)
 - [Résistivité et résistance](physics/resistivity-and-resistance.md)
 
+### Oscillations
+
+- [Ondes stationnaires et résonance](physics/standing-waves-and-resonance.md)
+
 ## Chimie
 
 ### Équilibres acido-basiques

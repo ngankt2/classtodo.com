@@ -10,6 +10,10 @@
 - [Последовательное и параллельное соединение резисторов](physics/resistors-in-series-and-parallel.md)
 - [Удельное электрическое сопротивление и сопротивление](physics/resistivity-and-resistance.md)
 
+### Колебания
+
+- [Стоячие волны и резонанс](physics/standing-waves-and-resonance.md)
+
 ## Химия
 
 ### Кислотно-основные равновесия

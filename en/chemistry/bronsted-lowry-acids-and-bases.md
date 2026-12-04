@@ -10,15 +10,13 @@ Arrhenius described acids and bases in water in terms of hydronium and hydroxide
 \mathrm{HF+H_2O\rightleftharpoons F^-+H_3O^+}
 ```
 
-> [Illustration](<https://classtodo.com/science/bronsted-lowry-acids-and-bases#figure-inline-1>). HF donates a proton; water accepts it.
+> [Illustration](<https://classtodo.com/science/bronsted-lowry-acids-and-bases#figure-inline-2>). HF donates a proton; water accepts it.
 
 In the HF example, water accepts a proton. With pyridine, water instead donates a proton and forms hydroxide. The conjugate pairs are pyridinium/pyridine and water/hydroxide. A species able to donate or accept a proton is amphiprotic.
 
 ```math
 \mathrm{C_5H_5N+H_2O\rightleftharpoons C_5H_5NH^++OH^-}
 ```
-
-> [Illustration](<https://classtodo.com/science/bronsted-lowry-acids-and-bases#figure-inline-2>). Water can act as the proton donor.
 
 > [Illustration](<https://classtodo.com/science/bronsted-lowry-acids-and-bases#figure-inline-3>). The base and its conjugate acid differ by one proton.
 
@@ -87,6 +85,23 @@ Write the reactions of H₂PO₄⁻ with HBr and with OH⁻.
 $`\begin{gathered}\mathrm{H_2PO_4^-+HBr\rightleftharpoons H_3PO_4+Br^-}\\\mathrm{H_2PO_4^-+OH^-\rightleftharpoons HPO_4^{2-}+H_2O}\end{gathered}`$
 
 </details>
+
+## Ammonia takes a proton from water
+
+```math
+\mathrm{H_2O(l)+NH_3(aq)\rightleftharpoons OH^-(aq)+NH_4^+(aq)}
+```
+
+> [Illustration](<https://classtodo.com/science/bronsted-lowry-acids-and-bases#figure-inline-1>). Water and hydroxide form one conjugate pair. Ammonium and ammonia form the other.
+
+**Conjugate pairs in the four reactions**
+
+| Acid → conjugate base | Base → conjugate acid |
+| --- | --- |
+| \\(\\mathrm{HF\\to F^-}\\) | $`\mathrm{H_2O\to H_3O^+}`$ |
+| \\(\\mathrm{H\_2O\\to OH^-}\\) | $`\mathrm{C_5H_5N\to C_5H_5NH^+}`$ |
+| \\(\\mathrm{H\_2O\\to OH^-}\\) | $`\mathrm{H_2O\to H_3O^+}`$ |
+| \\(\\mathrm{H\_2O\\to OH^-}\\) | $`\mathrm{NH_3\to NH_4^+}`$ |
 
 ## OpenStax
 

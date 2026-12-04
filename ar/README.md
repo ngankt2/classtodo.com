@@ -10,6 +10,10 @@
 - [المقاومات على التوالي والتوازي](physics/resistors-in-series-and-parallel.md)
 - [المقاومية والمقاومة الكهربائية](physics/resistivity-and-resistance.md)
 
+### الأنصبة المقررة
+
+- [الموجات الواقفة والرنين](physics/standing-waves-and-resonance.md)
+
 ## الكيمياء
 
 ### اتزانات الأحماض والقواعد

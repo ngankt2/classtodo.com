@@ -10,6 +10,10 @@
 - [श्रेणी और समांतर क्रम में प्रतिरोधक](physics/resistors-in-series-and-parallel.md)
 - [प्रतिरोधकता और प्रतिरोध](physics/resistivity-and-resistance.md)
 
+### दोलन
+
+- [स्थिर तरंगें और अनुनाद](physics/standing-waves-and-resonance.md)
+
 ## रसायन विज्ञान
 
 ### अम्ल-क्षार साम्य

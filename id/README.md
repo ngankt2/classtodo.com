@@ -10,6 +10,10 @@
 - [Resistor seri dan paralel](physics/resistors-in-series-and-parallel.md)
 - [Resistivitas dan hambatan](physics/resistivity-and-resistance.md)
 
+### Osilasi
+
+- [Gelombang stasioner dan resonansi](physics/standing-waves-and-resonance.md)
+
 ## Kimia
 
 ### Kesetimbangan asam–basa

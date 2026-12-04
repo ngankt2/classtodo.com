@@ -10,6 +10,10 @@
 - [电阻的串联与并联](physics/resistors-in-series-and-parallel.md)
 - [电阻率与电阻](physics/resistivity-and-resistance.md)
 
+### 振动
+
+- [驻波与共振](physics/standing-waves-and-resonance.md)
+
 ## 化学
 
 ### 酸碱平衡

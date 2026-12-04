@@ -30,6 +30,7 @@
 - [Con lắc](vat-ly/pendulums.md)
 - [Dao động tắt dần](vat-ly/damped-oscillations.md)
 - [Dao động cưỡng bức và cộng hưởng](vat-ly/forced-oscillations.md)
+- [Sóng dừng và cộng hưởng](vat-ly/standing-waves-and-resonance.md)
 
 ### Mô-men động lượng
 

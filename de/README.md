@@ -10,6 +10,10 @@
 - [Widerstände in Reihen- und Parallelschaltung](physics/resistors-in-series-and-parallel.md)
 - [Spezifischer Widerstand und elektrischer Widerstand](physics/resistivity-and-resistance.md)
 
+### Schwingungen
+
+- [Stehende Wellen und Resonanz](physics/standing-waves-and-resonance.md)
+
 ## Chemie
 
 ### Säure-Base-Gleichgewichte

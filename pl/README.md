@@ -10,6 +10,10 @@
 - [Połączenie szeregowe i równoległe rezystorów](physics/resistors-in-series-and-parallel.md)
 - [Rezystywność i rezystancja](physics/resistivity-and-resistance.md)
 
+### Oscylacje
+
+- [Fale stojące i rezonans](physics/standing-waves-and-resonance.md)
+
 ## Chemia
 
 ### Równowagi kwasowo-zasadowe

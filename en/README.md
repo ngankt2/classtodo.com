@@ -30,6 +30,7 @@
 - [Pendulums](physics/pendulums.md)
 - [Damped Oscillations](physics/damped-oscillations.md)
 - [Forced Oscillations](physics/forced-oscillations.md)
+- [Standing Waves and Resonance](physics/standing-waves-and-resonance.md)
 
 ### Angular momentum
 

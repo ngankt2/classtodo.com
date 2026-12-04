@@ -10,15 +10,13 @@ Arrhenius mô tả acid và base trong nước qua ion hydronium và hydroxide. 
 \mathrm{HF+H_2O\rightleftharpoons F^-+H_3O^+}
 ```
 
-> [Hình minh họa](<https://classtodo.com/vi/science/bronsted-lowry-acids-and-bases#figure-inline-1>). HF cho proton, nước nhận proton.
+> [Hình minh họa](<https://classtodo.com/vi/science/bronsted-lowry-acids-and-bases#figure-inline-2>). HF cho proton, nước nhận proton.
 
 Trong ví dụ HF, nước nhận proton. Với pyridine, nước lại cho proton và tạo ion hydroxide. Hai cặp liên hợp là pyridinium/pyridine và nước/hydroxide. Tiểu phân vừa có thể cho vừa có thể nhận proton được gọi là chất lưỡng proton.
 
 ```math
 \mathrm{C_5H_5N+H_2O\rightleftharpoons C_5H_5NH^++OH^-}
 ```
-
-> [Hình minh họa](<https://classtodo.com/vi/science/bronsted-lowry-acids-and-bases#figure-inline-2>). Nước có thể đóng vai trò cho proton.
 
 > [Hình minh họa](<https://classtodo.com/vi/science/bronsted-lowry-acids-and-bases#figure-inline-3>). Base và acid liên hợp hơn kém nhau một proton.
 
@@ -87,6 +85,23 @@ Viết phản ứng của H₂PO₄⁻ với HBr và với OH⁻.
 $`\begin{gathered}\mathrm{H_2PO_4^-+HBr\rightleftharpoons H_3PO_4+Br^-}\\\mathrm{H_2PO_4^-+OH^-\rightleftharpoons HPO_4^{2-}+H_2O}\end{gathered}`$
 
 </details>
+
+## Ammonia nhận proton từ nước
+
+```math
+\mathrm{H_2O(l)+NH_3(aq)\rightleftharpoons OH^-(aq)+NH_4^+(aq)}
+```
+
+> [Hình minh họa](<https://classtodo.com/vi/science/bronsted-lowry-acids-and-bases#figure-inline-1>). Nước và ion hydroxide tạo một cặp liên hợp. Ion ammonium và ammonia tạo cặp còn lại.
+
+**Các cặp liên hợp trong bốn phản ứng**
+
+| Acid → base liên hợp | Base → acid liên hợp |
+| --- | --- |
+| \\(\\mathrm{HF\\to F^-}\\) | $`\mathrm{H_2O\to H_3O^+}`$ |
+| \\(\\mathrm{H\_2O\\to OH^-}\\) | $`\mathrm{C_5H_5N\to C_5H_5NH^+}`$ |
+| \\(\\mathrm{H\_2O\\to OH^-}\\) | $`\mathrm{H_2O\to H_3O^+}`$ |
+| \\(\\mathrm{H\_2O\\to OH^-}\\) | $`\mathrm{NH_3\to NH_4^+}`$ |
 
 ## Nguồn và giấy phép
 

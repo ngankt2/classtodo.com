@@ -10,6 +10,10 @@
 - [Perintang bersiri dan selari](physics/resistors-in-series-and-parallel.md)
 - [Kerintangan dan rintangan](physics/resistivity-and-resistance.md)
 
+### Ayunan
+
+- [Gelombang pegun dan resonans](physics/standing-waves-and-resonance.md)
+
 ## Kimia
 
 ### Keseimbangan asid–bes
